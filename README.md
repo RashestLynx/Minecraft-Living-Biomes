@@ -16,8 +16,8 @@ A Minecraft mod for Java and Bedrock.
 
 | | For | Direct download |
 |---|---|---|
-| **Java** | Minecraft Java Edition 1.21.1 with [Fabric](https://fabricmc.net/use/) and [Fabric API](https://modrinth.com/mod/fabric-api) | [living-biomes-1.0.1+mc1.21.1.jar](https://github.com/RashestLynx/Living-Biomes/raw/main/download/living-biomes-1.0.1+mc1.21.1.jar) |
-| **Bedrock** | Bedrock 1.26.30 (also written 26.30) or newer | [living-biomes-1.1.1-bedrock.mcaddon](https://github.com/RashestLynx/Living-Biomes/raw/main/download/living-biomes-1.1.1-bedrock.mcaddon) |
+| **Java** | Minecraft Java Edition 1.21.1 with [Fabric](https://fabricmc.net/use/) and [Fabric API](https://modrinth.com/mod/fabric-api) | [living-biomes-1.0.1+mc1.21.1.jar](https://github.com/RashestLynx/Minecraft-Living-Biomes/raw/main/download/living-biomes-1.0.1+mc1.21.1.jar) |
+| **Bedrock** | Bedrock 1.26.30 (also written 26.30) or newer | [living-biomes-1.1.1-bedrock.mcaddon](https://github.com/RashestLynx/Minecraft-Living-Biomes/raw/main/download/living-biomes-1.1.1-bedrock.mcaddon) |
 
 **Java:** put the jar and Fabric API in your `mods` folder. On a server, both the server and every player need it.
 
